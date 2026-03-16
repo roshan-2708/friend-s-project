@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CUTM AI Search Engine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<header>
+    <h1>🤖 CUTM AI Search Engine</h1>
+    <p>Advanced Student Intelligence System</p>
+</header>
+
+<div class="search-box">
+    <select id="filterType">
+        <option value="all">All</option>
+        <option value="name">Name</option>
+        <option value="regd">Registration</option>
+        <option value="mentor">Mentor</option>
+    </select>
+
+    <input type="text" id="searchInput" placeholder="Search student, regd no, mentor...">
+    <button id="voiceBtn">🎤</button>
+</div>
+
+<div id="suggestions"></div>
+<div id="resultCount"></div>
+<div id="results"></div>
+
+<!-- Floating Chat Button -->
+<div id="chatToggle">🤖</div>
+
+<!-- Chatbot -->
+<div id="chatbot">
+    <div class="chat-header">
+        CUTM BOT
+        <span id="closeChat">✖</span>
+    </div>
+    <div id="chatBox"></div>
+    <input type="text" id="chatInput" placeholder="Ask something...">
+</div>
+
+<!-- Student Profile Modal -->
+<div id="profileModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close-btn">✖</span>
+    <div id="profileDetails"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

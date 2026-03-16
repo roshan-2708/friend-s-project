@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f2027;
+    color: white;
+    text-align: center;
+}
+
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(-45deg, #00c6ff, #0072ff, #7928ca, #ff0080);
+    background-size: 400% 400%;
+    animation: bgMove 12s infinite;
+    z-index: -1;
+}
+
+@keyframes bgMove {
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+header {
+    margin-top: 40px;
+}
+
+.search-box {
+    margin: 30px auto;
+}
+
+.search-box input {
+    padding: 12px;
+    width: 40%;
+    border-radius: 25px;
+    border: none;
+}
+
+.search-box select, .search-box button {
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#results {
+    width: 60%;
+    margin: auto;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    margin: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+#suggestions {
+    width: 40%;
+    margin: auto;
+}
+
+#suggestions div {
+    background: rgba(0,0,0,0.7);
+    padding: 10px;
+    cursor: pointer;
+}
+
+#suggestions div:hover {
+    background: #00c6ff;
+}
+
+#chatToggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: cyan;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+#chatbot {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 300px;
+    background: rgba(0,0,0,0.85);
+    padding: 10px;
+    border-radius: 15px;
+    display: none;
+}
+
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+#chatBox {
+    height: 200px;
+    overflow-y: auto;
+    font-size: 14px;
+    text-align: left;
+}
+
+#chatInput {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background: white;
+    color: black;
+    margin: 10% auto;
+    padding: 25px;
+    width: 400px;
+    border-radius: 15px;
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+    from {transform: scale(0.7);}
+    to {transform: scale(1);}
+}
+
+.close-btn {
+    float: right;
+    cursor: pointer;
+    font-weight: bold;
+}
